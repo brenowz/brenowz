@@ -61,17 +61,6 @@
 </table>
 
 ---
-
-### Technologies Used
-
-<p align="left">
-  <img
-    width="60%"
-    src="https://github-readme-stats-multiuser.vercel.app/api/top-langs/?usernames=brenowz&theme=transparent&layout=compact&custom_title=Most%20Used%20Languages&langs_count=4"
-    alt="Top Languages"
-  />
-</p>
-
 <p align="center">
      <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
 </p>
